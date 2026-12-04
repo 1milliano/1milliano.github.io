@@ -170,6 +170,33 @@
       .platform-btn.primary { background: #fff; border-color: #fff; color: #111; }
       .platform-btn.primary:hover, .platform-btn.primary:focus-visible { background: transparent; color: #fff; }
 
+      /* ---------- Socials ---------- */
+      .social-row {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+        padding: 20px 0 4px;
+      }
+      .social-label {
+        font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+        color: var(--hero-soft); margin-right: 2px;
+      }
+      .social-btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        min-height: 48px; padding: 10px 16px 10px 12px; border-radius: 999px;
+        border: 1px solid rgba(255,255,255,.30);
+        color: var(--hero-ink); text-decoration: none; font-weight: 600; font-size: 14px; line-height: 1;
+        background: rgba(0,0,0,.48); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        transition: background .15s ease, color .15s ease, border-color .15s ease;
+      }
+      .social-btn svg { width: 22px; height: 22px; flex-shrink: 0; display: block; }
+      .social-btn .handle { font-weight: 500; color: #c9c9c4; font-size: 13.5px; }
+      .social-btn:hover, .social-btn:focus-visible { background: #fff; color: #111; border-color: #fff; }
+      .social-btn:hover .handle, .social-btn:focus-visible .handle { color: #333; }
+      @media (max-width: 480px) {
+        .social-row { gap: 8px; }
+        .social-btn { padding: 9px 14px 9px 11px; font-size: 13.5px; }
+        .social-btn svg { width: 20px; height: 20px; }
+      }
+
       /* ---------- Nav ---------- */
       .pagenav {
         position: sticky; top: 0; z-index: 20;
@@ -331,6 +358,21 @@
           <a class="platform-btn" href="https://soundcloud.com/1milliano" target="_blank" rel="noopener">SoundCloud</a>
           <a class="platform-btn" href="https://www.instagram.com/millivno/" target="_blank" rel="noopener">Instagram — @millivno</a>
         </nav>
+        <div class="social-row" aria-label="Milliano on social media">
+          <span class="social-label">Follow</span>
+          <a class="social-btn" href="https://www.instagram.com/millivno/" target="_blank" rel="noopener" aria-label="Instagram — @millivno">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram</span><span class="handle">@millivno</span>
+          </a>
+          <a class="social-btn" href="https://www.tiktok.com/@millivno" target="_blank" rel="noopener" aria-label="TikTok — @millivno">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            <span>TikTok</span><span class="handle">@millivno</span>
+          </a>
+          <a class="social-btn" href="https://www.snapchat.com/add/milliano7" target="_blank" rel="noopener" aria-label="Snapchat — milliano7">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.01 2.05c1.02 0 1.98.27 2.83.78.86.52 1.57 1.26 2.08 2.17.5.9.77 1.93.77 2.98 0 .32-.02.65-.07.97l-.03.21c-.04.21 0 .43.11.61.11.18.29.31.49.37.27.07.56.06.82-.03l.1-.03c.28-.09.58-.07.85.05.27.12.48.33.6.6.12.26.15.56.08.84-.07.28-.24.52-.47.69-.42.44-.86.74-1.3.88-.35.1-.66.32-.88.62-.22.3-.34.66-.34 1.03v1.68c0 .35.09.7.26 1.01l.07.12c.09.18.21.35.35.5.16.17.36.3.57.39.27.11.48.34.58.63.1.29.07.61-.08.88-.24.4-.66.64-1.12.64-.2 0-.4-.04-.58-.13-.37-.17-.78-.26-1.19-.26h-.31c-.44 0-.87.11-1.26.32-.4.22-.84.33-1.28.33s-.88-.11-1.28-.33c-.39-.21-.82-.32-1.26-.32h-.31c-.41 0-.82.09-1.19.26-.18.09-.38.13-.58.13-.46 0-.88-.24-1.12-.64-.15-.27-.18-.59-.08-.88.1-.29.31-.52.58-.63.21-.09.41-.22.57-.39.14-.15.26-.32.35-.5l.07-.12c.17-.31.26-.66.26-1.01v-1.68c0-.37-.12-.73-.34-1.03-.22-.3-.53-.52-.88-.62-.44-.14-.88-.44-1.3-.88-.23-.17-.4-.41-.47-.69-.07-.28-.04-.58.08-.84.12-.27.33-.48.6-.6.27-.12.57-.14.85-.05l.1.03c.26.09.55.1.82.03.2-.06.38-.19.49-.37.11-.18.15-.4.11-.61l-.03-.21c-.05-.32-.07-.65-.07-.97 0-1.05.27-2.08.77-2.98.51-.91 1.22-1.65 2.08-2.17.85-.51 1.81-.78 2.83-.78z"/></svg>
+            <span>Snapchat</span><span class="handle">milliano7</span>
+          </a>
+        </div>
         <div class="ticker" aria-hidden="true">
           <div class="ticker-track">
             <span>UK Rap</span><span class="dot-r">●</span><span>Grime</span><span class="dot-b">●</span><span>Chill Rap</span><span class="dot-w">●</span><span>&amp; More</span><span class="dot-r">●</span>
@@ -686,7 +728,7 @@
     <footer>
       <div class="wrap">
         <p class="foot-name">Milliano</p>
-        <p>Instagram <a href="https://www.instagram.com/millivno/" target="_blank" rel="noopener">@millivno</a> · <a href="https://open.spotify.com/artist/3MebkSaanEOgprCFs5iSMi" target="_blank" rel="noopener">Spotify</a> · <a href="https://music.apple.com/gb/artist/milliano/1736033228?uo=4" target="_blank" rel="noopener">Apple Music</a> · <a href="https://www.deezer.com/artist/89099142" target="_blank" rel="noopener">Deezer</a> · <a href="https://soundcloud.com/1milliano" target="_blank" rel="noopener">SoundCloud</a></p>
+        <p>Instagram <a href="https://www.instagram.com/millivno/" target="_blank" rel="noopener">@millivno</a> · TikTok <a href="https://www.tiktok.com/@millivno" target="_blank" rel="noopener">@millivno</a> · Snapchat <a href="https://www.snapchat.com/add/milliano7" target="_blank" rel="noopener">milliano7</a> · <a href="https://open.spotify.com/artist/3MebkSaanEOgprCFs5iSMi" target="_blank" rel="noopener">Spotify</a> · <a href="https://music.apple.com/gb/artist/milliano/1736033228?uo=4" target="_blank" rel="noopener">Apple Music</a> · <a href="https://www.deezer.com/artist/89099142" target="_blank" rel="noopener">Deezer</a> · <a href="https://soundcloud.com/1milliano" target="_blank" rel="noopener">SoundCloud</a></p>
       </div>
     </footer>
 
